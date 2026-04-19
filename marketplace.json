@@ -1,0 +1,34 @@
+{
+  "app_name": "Basic Redis Chat App in Python",
+  "description": "Real-time chat application built with Python Flask, Socket.IO, and Redis pub/sub messaging",
+  "type": "Chat Application",
+  "language": [
+    "Python"
+  ],
+  "redis_commands": [
+    "AUTH",
+    "INCR",
+    "DECR",
+    "HMSET",
+    "EXISTS",
+    "HEXISTS",
+    "SET",
+    "GET",
+    "HGETALL",
+    "ZRANGEBYSCORE",
+    "ZADD",
+    "SADD",
+    "HMGET",
+    "SISMEMBER",
+    "SMEMBERS",
+    "SREM",
+    "PUBLISH",
+    "SUBSCRIBE"
+  ],
+  "redis_use_cases": [
+    "Pub/Sub"
+  ]
+}
+  "verticals": [],
+  "markdown": "https://raw.githubusercontent.com/redis-developer/basic-redis-chat-app-demo-python/master/README.md"
+}
